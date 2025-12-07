@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "698372634422",
+    "project_id": "prueba3vanessa-91781",
+    "storage_bucket": "prueba3vanessa-91781.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:698372634422:android:919be3de3653a62662e597",
+        "android_client_info": {
+          "package_name": "com.example.segundapruebaandroid_vanessagonzalez"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtXNdT89rO3LEvYLWRk9QDreUjWRxWbXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
